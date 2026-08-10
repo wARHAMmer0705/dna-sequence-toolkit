@@ -1,0 +1,10 @@
+>seq1 example short sequence
+ATCGGCTA
+
+>seq2 example multi-line sequence
+ATCGGCTAGCTAGCTA
+GCTAGCTAGCTAGCTA
+TTAGGCATCGATCGAT
+
+>seq3 example with a repeated motif for testing
+ATGATGATGCCCGGGATG
